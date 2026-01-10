@@ -1,1 +1,11 @@
 resources/graphics filter=lfs diff=lfs merge=lfs -text
+resources/drawables/launcher_icon.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime1.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime2_resized.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime2.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTimeHero-small.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTimeHero.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime1_resized.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime3_resized.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTime3.png filter=lfs diff=lfs merge=lfs -text
+resources/graphics/BinaryTimeCapture.png filter=lfs diff=lfs merge=lfs -text
