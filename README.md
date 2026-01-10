@@ -1,6 +1,6 @@
 # Garmin Binary Time
 
-A minimalist, elegant, nerdy, typography-focused Garmin Connect IQ watch face that displays the current time as a series of filled or empty squares, representing binary digits.
+A minimalist, elegant, nerdy, Garmin Connect IQ watch face that displays the current time as a series of filled or empty squares, representing binary digits.
 
 ![Binary Time Time](resources/graphics/BinaryTimeHero-small.png)
 
