@@ -14,17 +14,23 @@ class BinaryTime {
     private static const BOX_WIDTH_FRACTION = 0.6;
     private static const BOX_HEIGHT_FRACTION = BOX_WIDTH_FRACTION;
 
+    private static const OUTLINE_COLOR = Graphics.COLOR_TRANSPARENT;
+
     private static const HOUR_ON_COLOR = Graphics.COLOR_LT_GRAY;
     private static const HOUR_OFF_COLOR = Graphics.COLOR_DK_GRAY;
-    private static const HOUR_OUTLINE_COLOR = Graphics.COLOR_WHITE;
+    private static const HOUR_OUTLINE_COLOR = OUTLINE_COLOR;
 
     private static const MINUTE_ON_COLOR = 0xFF0000; // red
     private static const MINUTE_OFF_COLOR = 0x660000; // dark red
-    private static const MINUTE_OUTLINE_COLOR = Graphics.COLOR_WHITE;
+    private static const MINUTE_OUTLINE_COLOR = OUTLINE_COLOR;
+
+    // private static const MINUTE_ON_COLOR = 0xFF8000;
+    // private static const MINUTE_OFF_COLOR = 0x663300;
+    // private static const MINUTE_OUTLINE_COLOR = OUTLINE_COLOR;
 
     private static const SECOND_ON_COLOR = Graphics.COLOR_LT_GRAY;
     private static const SECOND_OFF_COLOR = Graphics.COLOR_DK_GRAY;
-    private static const SECOND_OUTLINE_COLOR = Graphics.COLOR_WHITE;
+    private static const SECOND_OUTLINE_COLOR = OUTLINE_COLOR;
 
     private static const BIT_OUTLINE_THICKNESS_RATIO = 0.1;
 
@@ -162,7 +168,7 @@ class BinaryTime {
         dc.setPenWidth(1);
 
         return self;
-        
+
     }
 
     private function _bitAt(number as Number, index as Number) as Boolean {
