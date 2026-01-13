@@ -4,7 +4,7 @@ A minimalist, elegant, nerdy, Garmin Connect IQ watch face that displays the cur
 
 ![Binary Time Time](resources/graphics/BinaryTimeHero-small.png)
 
-Available from [Garmin Connect IQ Developer portal](https://apps.garmin.com/apps/{blank:app-id}) or through the Connect IQ mobile app.
+Available from [Garmin Connect IQ Developer portal](https://apps.garmin.com/apps/0b7eb912-c415-4534-ba48-0f0fb1b5ca5e) or through the Connect IQ mobile app.
 
 > **Note**  
 > Binary Time is part of a [collection of unconventional Garmin watch faces](https://github.com/wkusnierczyk/garmin-watch-faces). It has been developed for fun, as a proof of concept, and as a learning experience.
